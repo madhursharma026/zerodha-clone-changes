@@ -1,5 +1,5 @@
 import Header from '@/components/Header/header'
-import LeftSidebar from '@/components/LeftSidebar/LeftSibar'
+import LeftSidebar from '@/components/LeftSidebar/LeftSidebar'
 import { Card, Row } from 'react-bootstrap'
 
 export default function Layout({ children }) {

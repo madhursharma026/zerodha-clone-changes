@@ -21,6 +21,7 @@
     max-height: calc(100vh - 120px);
     scrollbar-width: thin;
     scrollbar-color: #ccc transparent;
+    overflow-x: hidden;
 }
 
 @media (max-width: 1125px) {
@@ -43,4 +44,30 @@
 .valueColumn {
     white-space: nowrap;
     text-align: right;
+}
+
+/* Hover Swap */
+.hoverEffectColumnShow {
+    display: none !important;
+}
+
+.hoverEffectColumnBlock {
+    display: block !important;
+}
+
+.hoverEffect:hover .hoverEffectColumnShow {
+    display: block !important;
+}
+
+.hoverEffect:hover .hoverEffectColumnBlock {
+    display: none !important;
+}
+
+.hoverEffect:hover {
+    background: #e0e0e0;
+    cursor: all-scroll;
+}
+
+.hoverBtn {
+    width: 30px;
 }
